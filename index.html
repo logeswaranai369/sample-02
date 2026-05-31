@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard</title>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+            margin: 0;
+            background-color: #f0f2f5;
+            display: block;
+        }
+        .sidebar {
+            width: 240px;
+            background-color: #111827;
+            color: #fff;
+            position: fixed;
+            top: 0;
+            bottom: 0;
+            left: 0;
+            padding: 20px;
+        }
+        .sidebar h2 {
+            font-size: 1.2em;
+            margin-bottom: 30px;
+            color: #3b82f6;
+        }
+        .sidebar a {
+            display: block;
+            color: #d1d5db;
+            text-decoration: none;
+            padding: 10px 0;
+            margin-bottom: 5px;
+        }
+        .sidebar a:hover {
+            color: #fff;
+        }
+        .main-content {
+            margin-left: 280px;
+            padding: 40px;
+        }
+        .header {
+            margin-bottom: 30px;
+        }
+        .header h1 {
+            margin: 0;
+            font-size: 1.8em;
+        }
+        .grid {
+            display: table;
+            width: 100%;
+            table-layout: fixed;
+            border-collapse: separate;
+            border-spacing: 20px 0;
+            margin-bottom: 30px;
+        }
+        .card {
+            display: table-cell;
+            background: #fff;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+        }
+        .card-title {
+            color: #6b7280;
+            font-size: 0.85em;
+            text-transform: uppercase;
+            margin-bottom: 10px;
+        }
+        .card-value {
+            font-size: 1.8em;
+            font-weight: bold;
+            color: #111827;
+        }
+        table {
+            width: 100%;
+            background: #fff;
+            border-collapse: collapse;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+        }
+        th, td {
+            padding: 12px 15px;
+            text-align: left;
+            border-bottom: 1px solid #e5e7eb;
+        }
+        th {
+            background-color: #f9fafb;
+            color: #374151;
+            font-weight: 600;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="sidebar">
+        <h2>AppAdmin</h2>
+        <a href="#">Overview</a>
+        <a href="#">Analytics</a>
+        <a href="#">Users</a>
+        <a href="#">Settings</a>
+    </div>
+
+    <div class="main-content">
+        <div class="header">
+            <h1>System Overview</h1>
+        </div>
+
+        <div class="grid">
+            <div class="card">
+                <div class="card-title">Total Active Users</div>
+                <div class="card-value">12,482</div>
+            </div>
+            <div class="card">
+                <div class="card-title">Monthly Revenue</div>
+                <div class="card-value">$45,210</div>
+            </div>
+            <div class="card">
+                <div class="card-title">Server Uptime</div>
+                <div class="card-value">99.98%</div>
+            </div>
+        </div>
+
+        <h2>Recent Transactions</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th>ID</th>
+                    <th>Customer</th>
+                    <th>Status</th>
+                    <th>Amount</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>#1024</td>
+                    <td>Sarah Jenkins</td>
+                    <td>Success</td>
+                    <td>$129.00</td>
+                </tr>
+                <tr>
+                    <td>#1023</td>
+                    <td>Michael Chang</td>
+                    <td>Pending</td>
+                    <td>$45.50</td>
+                </tr>
+                <tr>
+                    <td>#1022</td>
+                    <td>Emma Watson</td>
+                    <td>Success</td>
+                    <td>$899.00</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+</body>
+</html>
